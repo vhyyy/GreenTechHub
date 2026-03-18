@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Tech Hub | Công Nghệ Cho Tương Lai Xanh</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #27ae60;
+            --dark: #2c3e50;
+            --light: #f4f7f6;
+            --white: #ffffff;
+            --transition: all 0.3s ease;
+        }
+
+        body { font-family: 'Roboto', sans-serif; margin: 0; color: var(--dark); background: var(--light); }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Header */
+        header { background: var(--white); padding: 20px 0; box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 100; }
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-family: 'Montserrat', sans-serif; font-weight: 700; color: var(--primary); font-size: 1.5rem; }
+        
+        /* Hero Section */
+        #hero { 
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1920&q=80') center/cover;
+            height: 80vh; display: flex; align-items: center; text-align: center; color: var(--white);
+        }
+        #hero h1 { font-family: 'Montserrat', sans-serif; font-size: 3.5rem; margin-bottom: 20px; }
+        
+        /* Solutions */
+        #solutions { padding: 80px 0; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px; }
+        .card { background: var(--white); padding: 40px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); transition: var(--transition); text-align: center; }
+        .card:hover { transform: translateY(-10px); border-bottom: 5px solid var(--primary); }
+        .icon { font-size: 3rem; margin-bottom: 15px; display: block; }
+
+        /* Contact Form */
+        #contact { padding: 80px 0; background: var(--white); }
+        form { max-width: 600px; margin: 0 auto; display: flex; flex-direction: column; gap: 15px; }
+        input, textarea { padding: 15px; border: 1px solid #ddd; border-radius: 8px; font-size: 1rem; }
+        .btn { background: var(--primary); color: white; padding: 15px; border: none; border-radius: 8px; cursor: pointer; font-weight: bold; transition: var(--transition); }
+        .btn:hover { background: #219150; transform: scale(1.02); }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">GREEN TECH HUB</div>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <h1>Technology for a Greener Future</h1>
+            <p>Giải pháp công nghệ bền vững cho thế giới mai sau</p>
+            <br><a href="#contact" class="btn" style="text-decoration:none">Khám phá ngay</a>
+        </div>
+    </section>
+
+    <section id="solutions">
+        <div class="container">
+            <h2 style="text-align:center">Giải Pháp Của Chúng Tôi</h2>
+            <div class="grid">
+                <div class="card">
+                    <span class="icon">☀️</span>
+                    <h3>Solar Energy</h3>
+                    <p>Hệ thống điện mặt trời tối ưu cho hộ gia đình và doanh nghiệp.</p>
+                </div>
+                <div class="card">
+                    <span class="icon">♻️</span>
+                    <h3>Waste Management</h3>
+                    <p>Công nghệ xử lý rác thải thông minh và tái chế bền vững.</p>
+                </div>
+                <div class="card">
+                    <span class="icon">💧</span>
+                    <h3>Smart Irrigation</h3>
+                    <p>Hệ thống tưới tiêu tự động giúp tiết kiệm tới 50% nguồn nước.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 style="text-align:center">Liên Hệ Hợp Tác</h2>
+            <form>
+                <input type="text" placeholder="Tên của bạn" required>
+                <input type="email" placeholder="Email liên hệ" required>
+                <textarea placeholder="Nội dung lời nhắn" rows="5"></textarea>
+                <button type="submit" class="btn">Gửi Thông Tin</button>
+            </form>
+        </div>
+    </section>
+
+    <footer style="padding: 40px 0; text-align: center; background: var(--dark); color: white;">
+        <p>&copy; 2026 Green Tech Hub Project.</p>
+    </footer>
+</body>
+</html>
